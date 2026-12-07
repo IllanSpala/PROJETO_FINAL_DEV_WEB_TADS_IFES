@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vozes da Terra: observatório educativo sobre racismo ambiental, impactos territoriais no Brasil e caminhos para a justiça climática.">
+  <title>Vozes da Terra — Observatório de Racismo Ambiental</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="pular-conteudo" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <header class="cabecalho" id="topo">
+    <div class="container cabecalho-interno">
+      <a class="marca" href="#inicio">
+        <span class="marca-texto">
+          <strong>Vozes da Terra</strong>
+          <small>Observatório de Racismo Ambiental</small>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="botao-menu"
+        id="botao-menu"
+        aria-expanded="false"
+        aria-controls="menu-navegacao"
+        aria-label="Abrir menu de navegação"
+      >
+        <span class="linha-menu" aria-hidden="true"></span>
+        <span class="linha-menu" aria-hidden="true"></span>
+        <span class="linha-menu" aria-hidden="true"></span>
+      </button>
+
+      <nav class="navegacao" id="menu-navegacao" aria-label="Navegação principal">
+        <ul class="lista-nav">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#conceito">O que é</a></li>
+          <li><a href="#casos">Territórios</a></li>
+          <li><a href="#acao">Caminhos</a></li>
+          <li><a href="#participar" class="nav-destaque">Participar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <section class="secao secao-hero" id="inicio" aria-labelledby="titulo-principal">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-conteudo">
+            <p class="etiqueta">Justiça Climática e Direitos Territoriais</p>
+            <h1 id="titulo-principal">Racismo ambiental: quando a crise climática tem cor, CEP e classe</h1>
+            <p class="hero-lead">
+              A degradação do meio ambiente não atinge todas as pessoas da mesma forma. No Brasil,
+              populações negras, indígenas, quilombolas e periféricas enfrentam de maneira desproporcional
+              a falta de saneamento, enchentes, poluição industrial e a perda de seus territórios.
+            </p>
+            <div class="hero-acoes">
+              <a class="btn btn-primario" href="#casos">Explorar territórios e casos</a>
+              <a class="btn btn-contorno" href="#participar">Enviar um relato</a>
+            </div>
+          </div>
+
+          <figure class="hero-midia">
+            <img
+              src="img/hero-territorio.jpg"
+              alt="Vista panorâmica contrastando um bairro periférico brasileiro em encosta sob céu poluído de um lado e uma área de Mata Atlântica preservada com rio limpo e hortas comunitárias do outro"
+              width="1200"
+              height="675"
+            >
+            <figcaption>
+              Desigualdade socioambiental e resistência comunitária convivem nos mesmos territórios urbanos e rurais do país.
+            </figcaption>
+          </figure>
+        </div>
+
+        <dl class="faixa-indicadores" aria-label="Dados de referência sobre desigualdade ambiental">
+          <div class="indicador">
+            <dt>Saneamento desigual</dt>
+            <dd>
+              <strong>+2x</strong>
+              <span>A ausência de esgotamento sanitário adequado é mais de duas vezes maior entre domicílios negros do que entre brancos no Brasil (IBGE).</span>
+            </dd>
+          </div>
+          <div class="indicador">
+            <dt>Exposição climática</dt>
+            <dd>
+              <strong>8,9 mi</strong>
+              <span>Pessoas vivem em áreas mapeadas de risco hidrológico e geológico, concentradas majoritariamente em periferias urbanas (Cemaden).</span>
+            </dd>
+          </div>
+          <div class="indicador">
+            <dt>Guardiões da floresta</dt>
+            <dd>
+              <strong>80%</strong>
+              <span>Da biodiversidade preservada no planeta está em territórios protegidos por povos indígenas e comunidades tradicionais (ONU).</span>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="secao secao-clara" id="conceito" aria-labelledby="titulo-conceito">
+      <div class="container">
+        <div class="cabecalho-secao">
+          <p class="etiqueta">Fundamentos</p>
+          <h2 id="titulo-conceito">O que é racismo ambiental?</h2>
+          <p class="subtitulo-secao">
+            Compreender a origem do conceito ajuda a enxergar como decisões políticas, econômicas e urbanas
+            distribuem de forma desigual os benefícios da natureza e os custos da poluição.
+          </p>
+        </div>
+
+        <div class="conceito-grid">
+          <figure class="conceito-midia">
+            <img
+              src="img/conceito-cidade.jpg"
+              alt="Vista aérea diurna mostrando o contraste entre uma avenida arborizada com parque urbano de um lado e um bairro periférico densamente construído sem árvores do outro"
+              width="600"
+              height="450"
+              loading="lazy"
+            >
+            <figcaption>
+              A distribuição de árvores, parques e drenagem urbana reflete a segregação racial das cidades brasileiras.
+            </figcaption>
+          </figure>
+
+          <div class="conceito-texto">
+            <p>
+              O termo <strong>racismo ambiental</strong> foi cunhado em 1981 pelo líder afro-americano
+              dos direitos civis <strong>Dr. Benjamin Chavis</strong>, durante protestos contra a instalação
+              de um aterro de resíduos tóxicos em Warren County, uma comunidade majoritariamente negra
+              nos Estados Unidos.
+            </p>
+            <p>
+              No Brasil, pesquisadoras como <strong>Tania Pacheco</strong> e <strong>Selene Herculano</strong>
+              ampliaram o debate ao demonstrar que o fenômeno não depende apenas de intenção explícita:
+              ele opera de forma estrutural quando o Estado e grandes empreendimentos instalam obras poluentes,
+              rejeitos e riscos em áreas habitadas por populações negras, indígenas, ribeirinhas e de baixa renda,
+              negando a esses grupos o direito à consulta prévia e à infraestrutura segura.
+            </p>
+
+            <div class="acordeao" id="acordeao-conceitos">
+              <div class="acordeao-item">
+                <h3 class="acordeao-titulo">
+                  <button
+                    type="button"
+                    class="acordeao-botao"
+                    aria-expanded="true"
+                    aria-controls="painel-zonas"
+                    id="btn-zonas"
+                  >
+                    <span>O que são "zonas de sacrifício"?</span>
+                    <span class="acordeao-icone" aria-hidden="true">−</span>
+                  </button>
+                </h3>
+                <div class="acordeao-painel" id="painel-zonas" role="region" aria-labelledby="btn-zonas">
+                  <p>
+                    São localidades onde se concentram indústrias poluentes, lixões, barragens de rejeitos
+                    e infraestrutura precária, submetendo moradores a danos contínuos à saúde sob a justificativa
+                    de desenvolvimento econômico.
+                  </p>
+                </div>
+              </div>
+
+              <div class="acordeao-item">
+                <h3 class="acordeao-titulo">
+                  <button
+                    type="button"
+                    class="acordeao-botao"
+                    aria-expanded="false"
+                    aria-controls="painel-justica"
+                    id="btn-justica"
+                  >
+                    <span>Qual a relação com justiça climática?</span>
+                    <span class="acordeao-icone" aria-hidden="true">+</span>
+                  </button>
+                </h3>
+                <div class="acordeao-painel" id="painel-justica" role="region" aria-labelledby="btn-justica" hidden>
+                  <p>
+                    A justiça climática reconhece que quem menos emite gases de efeito estufa — como populações
+                    periféricas e comunidades tradicionais — é quem mais sofre com ondas de calor, enchentes e secas
+                    extremas, exigindo reparação e prioridade em políticas de adaptação.
+                  </p>
+                </div>
+              </div>
+
+              <div class="acordeao-item">
+                <h3 class="acordeao-titulo">
+                  <button
+                    type="button"
+                    class="acordeao-botao"
+                    aria-expanded="false"
+                    aria-controls="painel-consulta"
+                    id="btn-consulta"
+                  >
+                    <span>O que garante a Convenção 169 da OIT?</span>
+                    <span class="acordeao-icone" aria-hidden="true">+</span>
+                  </button>
+                </h3>
+                <div class="acordeao-painel" id="painel-consulta" role="region" aria-labelledby="btn-consulta" hidden>
+                  <p>
+                    Ratificada pelo Brasil, a Convenção 169 da Organização Internacional do Trabalho assegura
+                    aos povos indígenas, quilombolas e comunidades tradicionais o direito à consulta livre,
+                    prévia e informada antes de qualquer projeto ou lei que afete seus territórios.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pilares-grid">
+          <div class="pilar-card">
+            <span class="pilar-numero" aria-hidden="true">01</span>
+            <h3>Desigualdade estrutural</h3>
+            <p>
+              A herança histórica da exclusão fundiária empurrou populações negras e trabalhadoras
+              para áreas sem drenagem, coleta de esgoto ou transporte seguro.
+            </p>
+          </div>
+          <div class="pilar-card">
+            <span class="pilar-numero" aria-hidden="true">02</span>
+            <h3>Sacrifício territorial</h3>
+            <p>
+              Grandes projetos de mineração, energia e descarte frequentemente avançam sobre terras
+              indígenas, quilombolas e ribeirinhas sem escuta efetiva das comunidades.
+            </p>
+          </div>
+          <div class="pilar-card">
+            <span class="pilar-numero" aria-hidden="true">03</span>
+            <h3>Racismo climático</h3>
+            <p>
+              Com o aquecimento global, chuvas intensas e ondas de calor ampliam desigualdades preexistentes,
+              expondo quem tem menos recursos de proteção e moradia.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="casos" aria-labelledby="titulo-casos">
+      <div class="container">
+        <div class="cabecalho-secao">
+          <p class="etiqueta">Mapeamento Temático</p>
+          <h2 id="titulo-casos">Territórios e impactos no Brasil</h2>
+          <p class="subtitulo-secao">
+            Filtre por eixo temático ou pesquise uma palavra-chave para explorar como o racismo ambiental
+            se manifesta no cotidiano urbano e rural brasileiro.
+          </p>
+        </div>
+
+        <div class="controles-filtro">
+          <div class="campo-busca">
+            <label for="busca-casos" class="rotulo-oculto">Buscar casos por palavra-chave</label>
+            <input
+              type="search"
+              id="busca-casos"
+              name="busca"
+              placeholder="Buscar por tema, ex.: água, calor, mineração, quilombola..."
+              autocomplete="off"
+            >
+          </div>
+
+          <div class="grupo-filtros" role="group" aria-label="Filtrar casos por categoria">
+            <button type="button" class="btn-filtro ativo" data-categoria="todos" aria-pressed="true">Todos</button>
+            <button type="button" class="btn-filtro" data-categoria="urbano" aria-pressed="false">Urbano</button>
+            <button type="button" class="btn-filtro" data-categoria="clima" aria-pressed="false">Clima</button>
+            <button type="button" class="btn-filtro" data-categoria="industria" aria-pressed="false">Indústria</button>
+            <button type="button" class="btn-filtro" data-categoria="territorio" aria-pressed="false">Território</button>
+          </div>
+        </div>
+
+        <p class="status-resultados" id="contador-casos" aria-live="polite">
+          Exibindo 6 de 6 casos mapeados.
+        </p>
+
+        <div class="casos-grid" id="lista-casos">
+          <article class="card-caso" data-categoria="urbano">
+            <div class="card-midia">
+              <img
+                src="img/caso-saneamento.jpg"
+                alt="Córrego urbano estreito correndo ao lado de casas de alvenaria simples e passarelas na periferia de uma cidade brasileira"
+                width="600"
+                height="400"
+                loading="lazy"
+              >
+              <span class="tag-categoria">Urbano</span>
+            </div>
+            <div class="card-corpo">
+              <h3>Falta de saneamento nas periferias</h3>
+              <p class="card-resumo">
+                Milhões de moradores de bairros periféricos convivem com esgoto a céu aberto e abastecimento
+                intermitente de água tratada, ampliando doenças de veiculação hídrica.
+              </p>
+              <div class="card-detalhes" id="detalhes-saneamento" hidden>
+                <p>
+                  Segundo dados do Instituto Trata Brasil e do IBGE, o déficit de água potável e coleta de esgoto
+                  atinge de modo desproporcional mulheres negras chefes de domicílio, que também assumem o cuidado
+                  familiar quando crianças adoecem por falta de saneamento.
+                </p>
+              </div>
+              <button
+                type="button"
+                class="btn-detalhes"
+                aria-expanded="false"
+                aria-controls="detalhes-saneamento"
+              >
+                Ver mais
+              </button>
+            </div>
+          </article>
+
+          <article class="card-caso" data-categoria="clima">
+            <div class="card-midia">
+              <img
+                src="img/caso-enchentes.jpg"
+                alt="Casas construídas em degraus sobre uma encosta íngreme de barro vermelho cercada de vegetação tropical sob nuvens carregadas de tempestade"
+                width="600"
+                height="400"
+                loading="lazy"
+              >
+              <span class="tag-categoria">Clima</span>
+            </div>
+            <div class="card-corpo">
+              <h3>Deslizamentos e enchentes em encostas</h3>
+              <p class="card-resumo">
+                Chuvas extremas revelam quem foi historicamente empurrado para várzeas e morros sem contenção,
+                transformando eventos climáticos em tragédias anunciadas.
+              </p>
+              <div class="card-detalhes" id="detalhes-enchentes" hidden>
+                <p>
+                  Episódios recorrentes no litoral de São Paulo, na Região Metropolitana do Recife, na Baixada
+                  Fluminense e no Rio Grande do Sul evidenciam a urgência de obras de drenagem, moradia digna e
+                  planos de alerta construídos junto às associações de bairro.
+                </p>
+              </div>
+              <button
+                type="button"
+                class="btn-detalhes"
+                aria-expanded="false"
+                aria-controls="detalhes-enchentes"
+              >
+                Ver mais
+              </button>
+            </div>
+          </article>
+
+          <article class="card-caso" data-categoria="industria">
+            <div class="card-midia">
+              <img
+                src="img/caso-mineracao.jpg"
+                alt="Vista aérea de um rio sinuoso tomado por lama avermelhada de rejeitos de mineração atravessando vales verdes e pequenas áreas rurais em Minas Gerais"
+                width="600"
+                height="400"
+                loading="lazy"
+              >
+              <span class="tag-categoria">Indústria</span>
+            </div>
+            <div class="card-corpo">
+              <h3>Mineração e contaminação de bacias</h3>
+              <p class="card-resumo">
+                Rompimentos de barragens e a expansão minerária comprometem rios inteiros, inviabilizando a pesca,
+                a agricultura familiar e o acesso à água limpa em comunidades rurais e indígenas.
+              </p>
+              <div class="card-detalhes" id="detalhes-mineracao" hidden>
+                <p>
+                  Nas bacias dos rios Doce e Paraopeba, comunidades negras rurais e povos como os Krenak perderam
+                  não apenas a fonte de renda e abastecimento, mas vínculos culturais e espirituais ligados às águas,
+                  enquanto a reparação integral segue lenta.
+                </p>
+              </div>
+              <button
+                type="button"
+                class="btn-detalhes"
+                aria-expanded="false"
+                aria-controls="detalhes-mineracao"
+              >
+                Ver mais
+              </button>
+            </div>
+          </article>
+
+          <article class="card-caso" data-categoria="territorio">
+            <div class="card-midia">
+              <img
+                src="img/caso-quilombola.jpg"
+                alt="Comunidade quilombola rural cercada por agrofloresta, árvores tropicais nativas, casas simples de tons terrosos e rio limpo sob luz dourada da tarde"
+                width="600"
+                height="400"
+                loading="lazy"
+              >
+              <span class="tag-categoria">Território</span>
+            </div>
+            <div class="card-corpo">
+              <h3>Territórios quilombolas e tradicionais</h3>
+              <p class="card-resumo">
+                Comunidades quilombolas, indígenas e ribeirinhas conservam florestas e nascentes, mas enfrentam
+                lentidão na titulação de terras e pressão de desmatamento e grilagem.
+              </p>
+              <div class="card-detalhes" id="detalhes-quilombola" hidden>
+                <p>
+                  Estudos de monitoramento por satélite comprovam que territórios titulados apresentam taxas de
+                  desmatamento muito menores que o entorno. Garantir a demarcação territorial é uma das medidas mais
+                  eficazes de justiça racial e contenção da crise climática.
+                </p>
+              </div>
+              <button
+                type="button"
+                class="btn-detalhes"
+                aria-expanded="false"
+                aria-controls="detalhes-quilombola"
+              >
+                Ver mais
+              </button>
+            </div>
+          </article>
+
+          <article class="card-caso" data-categoria="urbano">
+            <div class="card-midia">
+              <img
+                src="img/caso-calor.jpg"
+                alt="Rua de asfalto e concreto sob sol forte em bairro denso de construções de tijolo aparente, com uma pequena muda solitária crescendo na calçada"
+                width="600"
+                height="400"
+                loading="lazy"
+              >
+              <span class="tag-categoria">Urbano</span>
+            </div>
+            <div class="card-corpo">
+              <h3>Ilhas de calor e falta de arborização</h3>
+              <p class="card-resumo">
+                Bairros periféricos chegam a registrar temperaturas vários graus acima de regiões centrais
+                arborizadas, agravando problemas respiratórios e cardiovasculares.
+              </p>
+              <div class="card-detalhes" id="detalhes-calor" hidden>
+                <p>
+                  A impermeabilização do solo e a escassez de praças arborizadas intensificam ondas de calor,
+                  especialmente em moradias com telhas de fibrocimento e pouca ventilação. Projetos comunitários de
+                  plantio urbano e parques lineares reduzem o calor local e fortalecem o convívio.
+                </p>
+              </div>
+              <button
+                type="button"
+                class="btn-detalhes"
+                aria-expanded="false"
+                aria-controls="detalhes-calor"
+              >
+                Ver mais
+              </button>
+            </div>
+          </article>
+
+          <article class="card-caso" data-categoria="industria">
+            <div class="card-midia">
+              <img
+                src="img/caso-residuos.jpg"
+                alt="Margem de estrada com descarte irregular de resíduos próxima a um bairro operário periférico, com chaminés industriais emitindo fumaça ao fundo"
+                width="600"
+                height="400"
+                loading="lazy"
+              >
+              <span class="tag-categoria">Indústria</span>
+            </div>
+            <div class="card-corpo">
+              <h3>Poluição industrial e descarte irregular</h3>
+              <p class="card-resumo">
+                Lixões, aterros e polos petroquímicos são frequentemente instalados próximos a bairros negros
+                e operários, elevando a exposição diária a partículas tóxicas.
+              </p>
+              <div class="card-detalhes" id="detalhes-residuos" hidden>
+                <p>
+                  A ausência de coleta seletiva eficiente e de fiscalização ambiental contínua transfere o passivo
+                  urbano para as bordas das metrópoles. O fortalecimento de cooperativas de catadores e a vigilância
+                  popular em saúde ambiental são respostas essenciais.
+                </p>
+              </div>
+              <button
+                type="button"
+                class="btn-detalhes"
+                aria-expanded="false"
+                aria-controls="detalhes-residuos"
+              >
+                Ver mais
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="estado-vazio" id="sem-resultados" hidden>
+          <p>Nenhum caso encontrado para o filtro ou termo pesquisado.</p>
+          <button type="button" class="btn btn-contorno" id="limpar-filtros">Limpar busca e filtros</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao-escura" id="acao" aria-labelledby="titulo-acao">
+      <div class="container">
+        <div class="cabecalho-secao cabecalho-claro">
+          <p class="etiqueta etiqueta-clara">Mobilização e Soluções</p>
+          <h2 id="titulo-acao">Caminhos para a justiça ambiental</h2>
+          <p class="subtitulo-secao">
+            Enfrentar o racismo ambiental exige combinar políticas públicas estruturais, valorização dos saberes
+            tradicionais e participação ativa da sociedade.
+          </p>
+        </div>
+
+        <div class="acoes-grid">
+          <div class="acao-card">
+            <h3>Políticas públicas com recorte racial</h3>
+            <p>
+              Priorizar saneamento básico, contenção de encostas, arborização urbana e transporte sustentável
+              nos bairros com maior vulnerabilidade socioambiental.
+            </p>
+          </div>
+          <div class="acao-card">
+            <h3>Educação ambiental antirracista</h3>
+            <p>
+              Integrar o debate sobre racismo ambiental nas escolas e universidades, aproximando ciência
+              climática, história territorial e cidadania.
+            </p>
+          </div>
+          <div class="acao-card">
+            <h3>Fortalecimento de lideranças locais</h3>
+            <p>
+              Garantir assento e poder de decisão para moradores de periferias, povos indígenas e quilombolas
+              em conselhos ambientais e planos diretores municipais.
+            </p>
+          </div>
+          <div class="acao-card">
+            <h3>Monitoramento cidadão e denúncia</h3>
+            <p>
+              Produzir mapas participativos de risco, cobrar transparência sobre licenciamento ambiental e
+              apoiar redes de defesa dos direitos humanos e da natureza.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao-clara" id="participar" aria-labelledby="titulo-participar">
+      <div class="container">
+        <div class="participar-grid">
+          <div class="participar-info">
+            <p class="etiqueta">Escuta Territorial</p>
+            <h2 id="titulo-participar">Participe ou envie um relato</h2>
+            <p>
+              Conhece uma situação de injustiça ambiental no seu bairro, desenvolve uma iniciativa comunitária
+              de arborização ou quer levar este conteúdo para sua escola? Escreva para nossa rede.
+            </p>
+
+            <div class="caixa-orientacao">
+              <h3>Como sua mensagem ajuda</h3>
+              <ul>
+                <li>Mapeamento colaborativo de demandas ambientais urbanas e rurais.</li>
+                <li>Divulgação de mutirões, hortas comunitárias e projetos educativos.</li>
+                <li>Articulação entre estudantes, pesquisadores e movimentos locais.</li>
+              </ul>
+            </div>
+
+            <p class="nota-privacidade">
+              <strong>Observação acadêmica:</strong> este é um site estático demonstrativo criado para a disciplina
+              de Desenvolvimento Front-End I. Os dados preenchidos são validados localmente no navegador e não são enviados a
+              servidores externos.
+            </p>
+          </div>
+
+          <div class="formulario-card">
+            <h3>Formulário de relato e participação</h3>
+            <p class="obrigatorios-aviso">Campos marcados com <span aria-hidden="true">*</span> são obrigatórios.</p>
+
+            <form id="form-relato" novalidate>
+              <div class="grupo-campo">
+                <label for="nome">Nome completo <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="nome"
+                  name="nome"
+                  placeholder="Ex.: Mariana Oliveira"
+                  autocomplete="name"
+                  aria-describedby="erro-nome"
+                  required
+                >
+                <p class="mensagem-erro" id="erro-nome" role="alert"></p>
+              </div>
+
+              <div class="grupo-campo">
+                <label for="email">E-mail <span aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Ex.: mariana@exemplo.com"
+                  autocomplete="email"
+                  aria-describedby="erro-email"
+                  required
+                >
+                <p class="mensagem-erro" id="erro-email" role="alert"></p>
+              </div>
+
+              <div class="grupo-campo">
+                <label for="tipo">Tipo de contribuição <span aria-hidden="true">*</span></label>
+                <select
+                  id="tipo"
+                  name="tipo"
+                  aria-describedby="erro-tipo"
+                  required
+                >
+                  <option value="">Selecione uma opção</option>
+                  <option value="Relato territorial">Relatar situação no meu território</option>
+                  <option value="Iniciativa comunitária">Divulgar iniciativa comunitária</option>
+                  <option value="Material educativo">Solicitar material educativo</option>
+                  <option value="Voluntariado ou parceria">Voluntariado ou parceria acadêmica</option>
+                </select>
+                <p class="mensagem-erro" id="erro-tipo" role="alert"></p>
+              </div>
+
+              <div class="grupo-campo">
+                <div class="rotulo-com-contador">
+                  <label for="mensagem">Mensagem ou relato <span aria-hidden="true">*</span></label>
+                  <span class="contador-caracteres" id="contador-caracteres" aria-live="polite">0 / 500 caracteres</span>
+                </div>
+                <textarea
+                  id="mensagem"
+                  name="mensagem"
+                  rows="5"
+                  maxlength="500"
+                  placeholder="Descreva a situação observada, a cidade/bairro ou como deseja participar..."
+                  aria-describedby="erro-mensagem contador-caracteres"
+                  required
+                ></textarea>
+                <p class="mensagem-erro" id="erro-mensagem" role="alert"></p>
+              </div>
+
+              <div class="grupo-checkbox">
+                <input type="checkbox" id="boletim" name="boletim" value="sim">
+                <label for="boletim">Desejo receber o boletim informativo mensal sobre justiça ambiental.</label>
+              </div>
+
+              <button type="submit" class="btn btn-secundario btn-largo">Enviar relato</button>
+
+              <div id="feedback-formulario" class="alerta-sucesso" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-grid">
+      <div class="rodape-sobre">
+        <p class="rodape-marca">Vozes da Terra</p>
+        <p>
+          Projeto educativo sobre racismo ambiental e justiça climática no Brasil, desenvolvido para a
+          disciplina de Desenvolvimento Front-End I com foco em acessibilidade, semântica e design responsivo.
+        </p>
+      </div>
+
+      <div class="rodape-links">
+        <p class="rodape-titulo">Navegação</p>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#conceito">O que é racismo ambiental</a></li>
+          <li><a href="#casos">Territórios e impactos</a></li>
+          <li><a href="#acao">Caminhos para ação</a></li>
+          <li><a href="#participar">Participar</a></li>
+        </ul>
+      </div>
+
+      <div class="rodape-github">
+        <a
+          class="btn btn-github"
+          href="https://github.com/IllanSpala"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg class="icone-github" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.35 1.12 2.92.85.09-.67.35-1.12.63-1.38-2.22-.26-4.55-1.14-4.55-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.31.1-2.72 0 0 .84-.28 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.26 10.26 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"/>
+          </svg>
+          <span>GitHub — IllanSpala</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="container rodape-base">
+      <p>&copy; 2026 Vozes da Terra — Trabalho acadêmico de Desenvolvimento Front-End I. Conteúdo de caráter educativo.</p>
+    </div>
+  </footer>
+
+  <button
+    type="button"
+    class="btn-topo"
+    id="btn-voltar-topo"
+    aria-label="Voltar ao topo da página"
+    hidden
+  >
+    ↑ Topo
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
